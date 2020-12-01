@@ -60,12 +60,15 @@ A command will be ran if you haven't sent any chat messages for a configurable a
 "antiAFK": {
     "afterSeconds": 250,
     "command": "/ping",
+    "serversearch": "singleplayer",
     "description": "Don't mark me as AFK plz."
 }
 ```
 afterSeconds - Amount of delay before sending another command. (Integer) (Required)
 
 command - The command to send to mark yourself as "Not AFK". (String) (Required)
+
+serversearch - Require the server IP to match this regex for the filter to be active. (RegEX) (Optional)
 
 description - A dummy string to label the entry. (String) (Optional)
 
@@ -78,11 +81,14 @@ A command will be ran if you fall below this y level.
 "voidFall": {
     "yLevel": -20,
     "command": "/tp @s 7 4 7",
+    "serversearch": "singleplayer",
     "description": "I don't want to fall in the void. Lol"
 },
 ```
 yLevel - y Level to fall under (double) (Optional)
 
 command - The command to send. (String) (Required)
+
+serversearch - Require the server IP to match this regex for the filter to be active. (RegEX) (Optional)
 
 description - A dummy string to label the entry. (String) (Optional)
