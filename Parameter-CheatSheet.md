@@ -51,7 +51,6 @@ description - A dummy string to label the entry. (String) (Optional)
 ## AntiAFK - Some servers kick you for not being active.
 A command will be ran if you haven't sent any chat messages for a configurable amount of seconds. 
 
-(Warning: won't check unless you get an incoming message)
 ```json
 "antiAFK": {
     "afterSeconds": 250,
