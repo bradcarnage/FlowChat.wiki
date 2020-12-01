@@ -7,6 +7,7 @@ These filters are initiated when you receive a chat message from the server.
     "serversearch": "singleplayer",
     "toastMe": false,
     "respondMsg": "pong!",
+    "noAntiSpam": false,
     "description": "pingpong"
 }
 ```
@@ -19,6 +20,8 @@ serversearch - Require the server IP to match this regex for the filter to be ac
 toastMe - Toast in ActionBar instead of sending to the client as a chat message. (Boolean) (Optional)
 
 respondMsg - Send the server this command upon receipt of this message. (RegEXrepl) (Optional)
+
+noAntiSpam - Allow sending the same message again. (Boolean) (Optional) (Usage Discouraged)
 
 description - A dummy string to label the entry. (String) (Optional)
 
