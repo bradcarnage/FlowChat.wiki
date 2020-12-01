@@ -12,13 +12,13 @@ These filters are initiated when you receive a chat message from the server.
 ```
 search - Search part of Search+Replace. (RegEX) (Required)
 
-replacement - Replacement part of Search+Replace. (RegEX) (Required) ("pleasecancelthismessage" to cancel, "$0" to not edit)
+replacement - Replacement part of Search+Replace. (RegEXrepl) (Required) ("pleasecancelthismessage" to cancel, "$0" to not edit)
 
 serversearch - Require the server IP to match this regex for the filter to be active. (RegEX) (Optional)
 
 toastMe - Toast in ActionBar instead of sending to the client as a chat message. (Boolean) (Optional)
 
-respondMsg - Send the server this command upon receipt of this message. (String) (Optional)
+respondMsg - Send the server this command upon receipt of this message. (RegEXrepl) (Optional)
 
 description - A dummy string to label the entry. (String) (Optional)
 
@@ -36,7 +36,7 @@ These filters are initiated when you are about to send a chat message to the ser
 ```
 msgsearch - Search part of Search+Replace. (RegEX) (Required)
 
-msgreplacement - Replacement part of Search+Replace. (RegEX) (Required) ("pleasecancelthismessage" to cancel, "$0" to not edit)
+msgreplacement - Replacement part of Search+Replace. (RegEXrepl) (Required) ("pleasecancelthismessage" to cancel, "$0" to not edit)
 
 serversearch - Require the server IP to match this regex for the filter to be active. (RegEX) (Optional)
 
