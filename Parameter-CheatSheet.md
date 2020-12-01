@@ -25,6 +25,8 @@ noAntiSpam - Allow sending the same message again. (Boolean) (Optional) (Usage D
 
 description - A dummy string to label the entry. (String) (Optional)
 
+
+
 ## Outgoing - Sending chat messages (Event Filterer)
 These filters are initiated when you are about to send a chat message to the server.
 ```json
@@ -64,5 +66,23 @@ A command will be ran if you haven't sent any chat messages for a configurable a
 afterSeconds - Amount of delay before sending another command. (Integer) (Required)
 
 command - The command to send to mark yourself as "Not AFK". (String) (Required)
+
+description - A dummy string to label the entry. (String) (Optional)
+
+
+
+## VoidFall - You really don't want to fall in the void.
+A command will be ran if you fall below this y level.
+
+```json
+"voidFall": {
+    "yLevel": -20,
+    "command": "/tp @s 7 4 7",
+    "description": "I don't want to fall in the void. Lol"
+},
+```
+yLevel - y Level to fall under (double) (Optional)
+
+command - The command to send. (String) (Required)
 
 description - A dummy string to label the entry. (String) (Optional)
